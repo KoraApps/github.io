@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="CalSnap privacy policy from KoraApps.">
-    <title>CalSnap Privacy Policy | KoraApps</title>
-    <style>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Calorie Science privacy, photo permissions, local records and guest account deletion.">
+<title>Calorie Science privacy policy | KoraApps</title>
+<style>
       :root {
         color-scheme: light;
         --ink: #17211e;
@@ -60,149 +60,48 @@
         margin-top: 48px;
         padding-top: 24px;
       }
-    </style>
-  </head>
-  <body>
-    <main>
-      <header>
-        <div class="brand">KoraApps</div>
-        <h1>CalSnap Privacy Policy</h1>
-        <p class="updated">Last revised: October 28, 2026</p>
-      </header>
 
-      <p>
-        CalSnap helps people track meals and calorie estimates. This policy
-        explains how CalSnap handles local device data, authentication and
-        security data, AI photo processing, and subscription information.
-        CalSnap Build 17 does not offer Cloud Backup, cloud synchronization,
-        or cloud restore of your local tracking data.
-      </p>
-
-      <h2>Local device data</h2>
-      <p>
-        CalSnap stores the information you enter locally on your device so the
-        app can work offline. This can include your name, goal, calorie target,
-        confirmed meal history, reusable foods, settings, reminder preferences,
-        and weight entries. Local data is not sent to CalSnap merely because you
-        use the app. You can delete the local device copy from CalSnap's data
-        controls or by removing the app. Deleting local data does not delete
-        historical cloud backups, authentication records, subscription records,
-        or server-side scan-count records.
-      </p>
-
-      <h2>Account data and AI photo processing</h2>
-      <p>
-        CalSnap uses Firebase Authentication and may create or restore an
-        anonymous account in the background to authenticate AI scan requests
-        and enforce scan limits. Restoring this authentication account does not
-        restore your meals, profile, or other local tracking data. The account
-        identifier is not displayed in the app. CalSnap also uses Firebase App
-        Check to help verify that requests come from the app and protect the
-        service from misuse. Authentication and security processing continue
-        even though Cloud Backup has been removed.
-      </p>
-      <p>
-        When you choose a photo, it stays on your device until you confirm the
-        scan. After confirmation, CalSnap sends the selected image and its file
-        type through Google Cloud Functions for Firebase to OpenAI to estimate
-        visible foods, portions, and nutrition. The Firebase request also
-        includes authentication and App Check information. CalSnap does not
-        explicitly include your Firebase account identifier, profile, weight,
-        or meal history in the request to OpenAI.
-      </p>
-      <p>
-        CalSnap's backend does not save the photo to its database, include photo
-        content in application logs, or attach it to meal history. The app
-        attempts to delete its temporary photo file after scanning or
-        cancellation; this does not delete your original gallery photo and is
-        not a guarantee of cleanup after a crash or interruption. CalSnap
-        submits photos to obtain the requested estimate. OpenAI may retain
-        submitted content under its API data-retention and safety policies;
-        provider security and abuse-monitoring rules also apply. CalSnap does
-        not promise immediate provider deletion or zero retention.
-      </p>
-      <p>
-        AI-generated estimates may be inaccurate and should always be reviewed
-        and edited before being saved. You can cancel before submitting the
-        photo or choose manual meal entry instead. Once processing has started,
-        cancellation or a timeout does not establish that a provider has
-        deleted the submitted photo.
-      </p>
-      <p>
-        CalSnap uses scan limits to help prevent misuse and manage costs.
-        Cloud Firestore stores scan-count records associated with your Firebase
-        account identifier, including the date, count, and update timestamp.
-        These records do not contain the photo and are not backups of your
-        local tracking data. A new daily allowance does not itself delete older
-        scan-count records. Application logs record scan completion or failure
-        information and may include image byte counts and returned food counts,
-        without photo content. No fixed retention period for these records or
-        logs is promised here.
-      </p>
-
-      <h2>Cloud Backup removal and previously stored data</h2>
-      <p>
-        Build 17 does not upload your profile, confirmed meal history, reusable
-        foods, settings, or weight entries for Cloud Backup or cloud
-        synchronization, and cannot restore that data from the cloud. Your
-        current tracking data remains on your device, separate from the online
-        processing described above.
-      </p>
-      <p>
-        Older versions may have stored cloud-backup data in Google Cloud
-        Firestore under a Firebase account identifier. Removing Cloud
-        Backup does not itself delete any previously stored data. Such data may
-        remain stored. Build 17 does not automatically delete those backups,
-        and no automatic 30-day deletion period is promised here.
-        Build 17 does not provide controls to manage or delete those older
-        backups.
-      </p>
-      <p>
-        For historical cloud-backup deletion requests, contact
-        <a href="mailto:koraapps.support@gmail.com">koraapps.support@gmail.com</a>.
-        We need to verify that the request concerns your data and identify the
-        associated account before deleting records. Anonymous accounts may be
-        difficult to identify if access has been lost. Deleting a historical
-        backup does not itself delete your Firebase Authentication account or
-        cancel a subscription. Never send us passwords, authentication tokens,
-        or other sign-in secrets.
-      </p>
-
-      <h2>Subscription and payment information</h2>
-      <p>
-        Where subscriptions are available, Apple App Store or Google Play
-        processes payments. CalSnap and KoraApps do not receive or store your
-        full payment-card details. RevenueCat processes purchase history,
-        subscription status, and your Firebase account identifier to provide,
-        manage, and verify Premium access. CalSnap uses that identifier as the
-        RevenueCat app user ID. The app checks the configured active Premium
-        entitlement, and the scan service independently checks RevenueCat to
-        determine the applicable AI scan allowance. This check does not send
-        the food photo to RevenueCat.
-      </p>
-      <p>
-        Restore Purchases attempts to restore eligible subscriptions associated
-        with your store account, subject to store and RevenueCat restore rules.
-        It does not restore local food history, profile, settings, other local
-        tracking data, or historical cloud backups. Subscription availability
-        and restoration depend on the build, store, and service configuration;
-        successful restoration is not guaranteed.
-      </p>
-
-      <h2>Contact and changes</h2>
-      <p>
-        For privacy questions or deletion requests, contact
-        <a href="mailto:koraapps.support@gmail.com">koraapps.support@gmail.com</a>.
-        We may update this policy as CalSnap changes; the latest version will
-        show its revision date.
-      </p>
-      <p>
-        Calorie estimates are informational and are not medical advice. People
-        with medical, dietary, or eating-disorder concerns should seek advice
-        from a qualified clinician.
-      </p>
-
-      <footer>Copyright 2026 KoraApps. All rights reserved.</footer>
-    </main>
-  </body>
-</html>
+      .notice { border: 1px solid var(--line); border-left: 4px solid var(--brand); padding: 16px; margin-bottom: 24px; background: white; }
+      nav { margin-bottom: 24px; }
+      a { overflow-wrap: anywhere; }
+      a:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; }
+      li { margin-bottom: 12px; }
+      .skip { position: absolute; left: -10000px; }
+      .skip:focus { left: 16px; top: 8px; background: white; padding: 8px; }
+      @media print { main { width: 100%; padding: 0; } nav, .skip { display: none; } h2 { break-after: avoid; } }
+</style>
+</head>
+<body><a class="skip" href="#main">Skip to content</a><main id="main">
+<header>
+<div class="brand">KoraApps · Calorie Science</div>
+<h1>Privacy policy</h1>
+<p class="updated">Calorie Science (formerly CalSnap) · iOS</p>
+<p class="updated">Last revised: December 24, 2026</p>
+<p class="updated">Effective date: December 24, 2026</p>
+</header><nav><a href="https://koraapps.github.io/github.io/terms/">Terms of Use</a></nav>
+<p>Fardowsa Isse, trading as KoraApps, provides Calorie Science (formerly CalSnap). KoraApps is responsible for how the app processes your personal data. You can explore nutrition lessons and food comparisons without purchasing Premium. The optional diary stores entries and reflections on your device. Estimates are educational and may be inaccurate.</p>
+<p>You must be at least 13 to use Calorie Science. If you are under 18, use it with a parent or guardian and obtain their permission where required by local law, including for purchases. While growing, do not use estimates to restrict food or pursue weight loss. Ask a qualified health professional about personal nutrition needs. Photo analysis is available only to adults, even with Premium.</p>
+<h2>Your device and guest access</h2>
+<p>Your profile, meal entries, saved foods, weight records, reflections, preferences and learning results are stored locally. The optional teen calculator uses age, sex, height, weight and activity to estimate daily energy needs on the device. It does not diagnose illness. Weight history can reveal sensitive information. If you save an estimate or goal, it becomes part of your profile. Device backups may include local records. Anyone who can access your unlocked device may be able to read them.</p>
+<p>We ask for an age group before starting guest services. We keep the group and a reminder date on this device. We ask again on the first launch after 30 days. The group is not sent to Firebase, RevenueCat or OpenAI. Your calculator birth date is used only for the calculation. If you are under 13, you cannot continue. You or your guardian can still contact us about existing data and manage Apple subscriptions. For eligible users, Firebase starts or resumes a guest account. RevenueCat uses the guest identifier to check purchases. Your age selection does not give permission for optional photo uploads.</p>
+<p>If you are an adult and choose photo analysis and confirm sending, the image is sent through Firebase to OpenAI for food recognition. You can uncheck permission or cancel before sending. You can use manual entry instead. For a photo already sent, contact us about withdrawal or deletion. An app user identifier supports authentication, scan allowances and subscription access through Firebase and RevenueCat. Deleting your local diary does not cancel a subscription or erase records held by service providers.</p>
+<p>We ask OpenAI not to store the result for later retrieval. OpenAI may keep request and response content in safety logs for up to 30 days by default. It may keep data longer for legal or security reasons, including review of flagged images. We do not opt in to sharing your scans for model training.</p>
+<h2>Purchases, security and service records</h2>
+<p>Firebase Authentication uses an account ID and network information to secure guest access. Google keeps logged authentication IP addresses for a few weeks. Other authentication records are generally kept until we initiate account deletion. Google says removal from live and backup systems can then take up to 180 days. This period applies to Firebase Authentication, not every service.</p>
+<p>Apple processes subscription payments. RevenueCat uses purchase history and account identifiers to check Premium access and restore purchases. We use Firebase authentication and app integrity checks to protect online services. We record your guest ID, date, scan count and update time to enforce limits and prevent misuse. A daily reset does not erase the previous record. Google, RevenueCat and OpenAI may process data outside your country. Our providers may process network information and diagnostics. We do not use food photos for advertising.</p>
+<p>Notifications are optional. Manage them in device settings. Avoid putting private details in support messages. We use your email address and message to respond to you and handle your request.</p>
+<h2>Deletion and rights</h2>
+<p>We use a request record and a separate receipt so you can check progress. After processing, the request record is removed and the receipt shows completion. Clearing local diary data leaves the deletion receipt available for checking status. Provider backups and records kept for legal reasons may remain for longer.</p>
+<p>To request permanent deletion of your online guest account and associated data, open Settings → Your Data → Delete guest account. Review the completion time and confirm. KoraApps processes requests without undue delay and completes deletion within 30 calendar days or sooner where legally required. We will explain any legally required retention. Return to the same option to check the status. Your local diary remains on your device unless you separately select Delete local data. Deleting a guest account does not cancel an Apple subscription.</p>
+<p>For help with your data, including if you lose access to your device, email koraapps.support@gmail.com. Please do not send passwords, health records or food photos. We may need to verify your request. Depending on applicable law, you can request access, correction, deletion, restriction or a portable copy, object to processing or complain to your data protection authority. You may withdraw consent at any time without affecting earlier lawful processing.</p>
+<h2>Why we process data</h2>
+<p>Where the GDPR applies, we rely on our legitimate interests in securing guest sessions, preventing abuse, recognising existing access at launch and understanding service reliability and subscription usage. We use pseudonymous identifiers and technical diagnostics for these purposes. We use scan counts to apply limits. Technical logs may include network addresses, request timing, image size and the number of items detected. <strong>You can object to processing based on legitimate interests by emailing us.</strong></p>
+<p>We process purchases, restoration and related support as necessary to provide your requested subscription. For other support we rely on our interest in answering your enquiries. We handle legally required requests to meet our obligations. Optional photo analysis relies on your consent. You can decline and use the catalogue. You do not need to enter weight or keep a diary to learn. Keep sensitive medical information out of photos and notes.</p>
+<h2>How long we keep records</h2>
+<p>Local records remain until you clear them or remove the app, subject to device backups. The current app does not back up your diary to our servers. If you used cloud backup in an earlier version, contact us about any remaining copies.</p>
+<p>We review records monthly. We remove daily scan counts after 30 days at the next monthly review unless a specific investigation or legal duty requires longer. We review guest accounts after 12 months without recorded activity and remove those no longer needed, after checking for ongoing use, purchases, restoration and unresolved requests. We do not decide inactivity from the original sign-in date alone.</p>
+<p>When deletion is complete, the separate receipt holds only a completion flag under a random code. We keep it while the app supports status checks for that receipt so that your device can confirm deletion and offer a new guest session. It contains no account ID, diary or photo.</p>
+<p>We clear ordinary support messages at the first monthly review after 30 days from resolution. We keep records needed for open disputes, fraud investigations, restoration or legal duties only while those purposes require them. Provider security logs follow the service retention rules described above. Contact us for help if a status check fails.</p>
+<h2>International processing</h2>
+<p>Processing may take place outside the EEA, including in the United States. For transfers requiring safeguards we use applicable European Commission adequacy decisions or standard contractual clauses and additional safeguards where needed. Email koraapps.support@gmail.com for details or a copy of the safeguards. You can also complain to Sweden’s <a href="https://www.imy.se/en/">IMY</a> or your local supervisory authority.</p>
+</main></body></html>
